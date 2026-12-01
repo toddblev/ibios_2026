@@ -1,0 +1,7 @@
+GEO_series	Sample	Accession	Rep_name	Tissue	Species	Datatype	Sequencer
+GSE243693	GSM7794410	SRR26142550	WT_rep1	leaves	Brachypodium distachyon	polyA+ RNA-seq	Illumina NovaSeq6000
+GSE243693	GSM7794411	SRR26142549	WT_rep2	leaves	Brachypodium distachyon	polyA+ RNA-seq	Illumina NovaSeq6000
+GSE243693	GSM7794412	SRR26142548	WT_rep3	leaves	Brachypodium distachyon	polyA+ RNA-seq	Illumina NovaSeq6000
+GSE243693	GSM7794413	SRR26142547	p4mut_rep1	leaves	Brachypodium distachyon	polyA+ RNA-seq	Illumina NovaSeq6000
+GSE243693	GSM7794414	SRR26142546	p4mut_rep2	leaves	Brachypodium distachyon	polyA+ RNA-seq	Illumina NovaSeq6000
+GSE243693	GSM7794415	SRR26142545	p4mut_rep3	leaves	Brachypodium distachyon	polyA+ RNA-seq	Illumina NovaSeq6000
